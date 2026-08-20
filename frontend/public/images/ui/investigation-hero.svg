@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" fill="none">
+        <!-- Dark Emerald Base -->
+        <rect width="1000" height="400" fill="#06120B"/>
+        
+        <!-- Radial Intelligence Glow -->
+        <radialGradient id="grad_Investigation_Case_Workspace" cx="60%" cy="40%" r="70%">
+            <stop offset="0%" stop-color="#16A34A" stop-opacity="0.35"/>
+            <stop offset="60%" stop-color="#081A10" stop-opacity="0.8"/>
+            <stop offset="100%" stop-color="#06120B" stop-opacity="1"/>
+        </radialGradient>
+        <rect width="1000" height="400" fill="url(#grad_Investigation_Case_Workspace)"/>
+        
+        <!-- Grid Pattern Overlay -->
+        <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E4D2D" stroke-width="0.5" opacity="0.35"/>
+        </pattern>
+        <rect width="1000" height="400" fill="url(#grid)"/>
+
+        <!-- Cyber Telemetry Circles & Light Trails -->
+        <circle cx="780.0" cy="192.0" r="152.0" stroke="#16A34A" stroke-width="1.5" stroke-dasharray="8 8" opacity="0.5"/>
+        <circle cx="780.0" cy="192.0" r="88.0" stroke="#86EFAC" stroke-width="1" opacity="0.6"/>
+        <circle cx="780.0" cy="192.0" r="32.0" fill="#16A34A" opacity="0.25"/>
+
+        <path d="M 400.0 100.0 L 650.0 192.0 L 920.0 140.0" stroke="#16A34A" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+        <circle cx="650.0" cy="192.0" r="4" fill="#22C55E"/>
+        <circle cx="920.0" cy="140.0" r="4" fill="#86EFAC"/>
+
+        <!-- Text Overlay -->
+        <text x="60" y="168.0" font-family="Inter, sans-serif" font-size="28" font-weight="900" fill="#F8FAFC" letter-spacing="1.8">INVESTIGATION CASE WORKSPACE</text>
+        <text x="60" y="224.00000000000003" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#86EFAC" letter-spacing="2">EVIDENCE METADATA & TIMELINE MANAGEMENT</text>
+        <line x1="60" y1="256.0" x2="380" y2="256.0" stroke="#16A34A" stroke-width="2.5" opacity="0.85"/>
+    </svg>

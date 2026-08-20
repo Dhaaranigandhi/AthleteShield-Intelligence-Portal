@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background-deep text-content-primary overflow-x-hidden;
+  }
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #06120B;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1E4D2D;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #16A34A;
+}
+
+/* Glassmorphism helpers */
+.glass-panel {
+  background: rgba(16, 45, 27, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(30, 77, 45, 0.5);
+}
+
+.glass-card {
+  background: linear-gradient(135deg, rgba(16, 45, 27, 0.8) 0%, rgba(8, 26, 16, 0.9) 100%);
+  backdrop-filter: blur(8px);
+  border: 1px solid #1E4D2D;
+}
+
+.glow-border {
+  border: 1px solid #16A34A;
+  box-shadow: 0 0 15px rgba(22, 163, 74, 0.2);
+}
+
+/* Print CSS for Intelligence Reports */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .glass-card, .glass-panel {
+    background: #ffffff !important;
+    border: 1px solid #ccc !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+  }
+}
