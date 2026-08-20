@@ -71,3 +71,4 @@ npm run dev
 docker-compose -f docker-compose.prod.yml up -d --build
 ```
 Link : https://athleteshield-intelligence-frontend.onrender.com/
+Prototype URL : https://drive.google.com/file/d/1trtMjdaDJ_eatTobyrLF6mpwM-rX9M10/view?usp=drive_link
